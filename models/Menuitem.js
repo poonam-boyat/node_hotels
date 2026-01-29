@@ -35,6 +35,8 @@ num_sales:{
 
 });
 
+
+
 const menuItem = mongoose.model('MenuItem',menuItemSchema);
 
 export default  menuItem;
