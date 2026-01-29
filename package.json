@@ -1,0 +1,17 @@
+{
+  "name": "nodedb",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.22.1",
+    "mongoose": "^9.0.2"
+  }
+}
