@@ -1,6 +1,8 @@
 import express, { response } from "express";
 // import bodyParser from "body-parser";
  import connectDB from "./config/db.js";
+ import dotenv from "dotenv";
+ dotenv.config();
 //  import Person from "./models/Person.js";
 //  import menuItem from "./models/menuitem.js";
 //  import personRoutes from "./routes/personRoutes.js" ;
@@ -9,11 +11,12 @@ import express, { response } from "express";
 // app.use('/person', personRoutes);
 
 const app = express();
-
+const PORT = process.env || 5000;
 //body-parser middleware
 app.use(express.json());
 // app.use(express.urlencoded({ extended: true}));
 app.use("/person", personRoutes);
+app.use("/menu", personRoutes);
 app.use("/api", personRoutes);
 
 connectDB();
@@ -63,6 +66,8 @@ import menuItem from "./models/Menuitem.js";
  app.use('/person', personRoutes);
  app.use('/menu',menuItem);
 
+
+ 
 
 app.listen(5000,()=>{
     console.log("server ruuning on port 5000");

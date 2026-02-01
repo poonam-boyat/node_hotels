@@ -1,4 +1,8 @@
 import mongoose from "mongoose";
+// const mongoURL = 'mongodb+srv://adminUser:user@231@cluster0.vir4fbx.mongodb.net/'
+// const mongoURL = process.env.MONGODB_URL_LOCAL; //replc mydtabse with your database name
+const mongoURL = process.env.MONGODB_URL;
+
 const  connectDB = async () =>{
 try{
     await 

@@ -60,6 +60,7 @@ router.get('/:workType', async(req,res) =>{
     
 });
 
+router.post
 //menu post methoud
 router.post('/menu', async (req,res)=>{
     try{

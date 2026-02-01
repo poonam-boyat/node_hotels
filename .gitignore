@@ -1,3 +1,4 @@
 # ignire node_modele direcotrry
 node_modules/
 
+.env
